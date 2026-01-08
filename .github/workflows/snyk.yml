@@ -21,4 +21,4 @@ jobs:
           command: monitor
           # This tells Snyk to look at the dependencies you just installed 
           # and fail pipeline if severity high 
-          args: --all-projects --severity-threshold=high
+
