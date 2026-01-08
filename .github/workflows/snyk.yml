@@ -1,5 +1,6 @@
 name: Snyk SCA Scan
 
+
 on:
   push:
     branches: [ "snyk" ]
